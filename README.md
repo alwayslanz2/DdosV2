@@ -50,7 +50,7 @@ Moreover, the tool is designed with ease of use in mind, allowing even novice us
 
 # Installation
 
-`git clone https://github.com/blackhatethicalhacking/DDoSlayer.git`
+`git clone https://github.com/alwayslanz2/DdosV2.git`
 
 `cd DDoSlayer`
 
@@ -113,7 +113,3 @@ Introducing our Merch Store, designed for the Offensive Security community. Expl
 Hack with style and showcase your dedication to hacker culture with gear that’s as dynamic and resilient as you are. 😊
 </p>
 
-<p align="center">
-
-<img src="https://github.com/blackhatethicalhacking/blackhatethicalhacking/blob/main/Merch_Promo.gif" width="540px" height="540">
-  </p>
